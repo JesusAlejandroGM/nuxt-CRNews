@@ -1,0 +1,1 @@
+export { default } from "file:///S:/UNA/Arquitectura%20de%20Informaci%C3%B3n/Tarea_01/node_modules/@nuxt/vite-builder/dist/runtime/vite-node.mjs"
